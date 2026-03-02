@@ -1,0 +1,8 @@
+
+1. OVCA2
+Official Symbol: OVCA2 and Name: OVCA2 serine hydrolase domain containing [Canis lupus familiaris (dog)]
+Other Designations: esterase OVCA2; ovarian tumor suppressor candidate 2
+Chromosome: 9
+Annotation: Chromosome 9 NC_051813.1 (46977968..46979402)
+ID: 611290
+
